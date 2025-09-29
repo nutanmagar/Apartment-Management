@@ -1,0 +1,47 @@
+.notice-container {
+    padding: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  .notice-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 30px;
+  }
+  
+  .notice-form input,
+  .notice-form textarea {
+    padding: 10px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .notice-form button {
+    padding: 10px;
+    background-color: #007bff;
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+  }
+  
+  .notice-list .notice-card {
+    background-color: #f2f2f2;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+  }
+  
+  .notice-card h3 {
+    margin-bottom: 5px;
+  }
+  
+  .notice-card small {
+    color: gray;
+    font-size: 0.8rem;
+  }
+  
